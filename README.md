@@ -92,7 +92,7 @@ The application uses Python's standard library and requires no external dependen
 3. Execute the Python source file:
 
 ```bash
-python shopping_cart_final_v2.py
+python "Module 8 Source Code.py"
 ```
 
 4. Enter the customer's name and current date.
